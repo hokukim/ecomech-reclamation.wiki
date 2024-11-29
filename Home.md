@@ -4,4 +4,4 @@ A robot awakens in a ruined world. Having no other memories of the past, the rob
 
 The directive was given to the robot by its creator. Along its journey, the robot learns of the history of its world through books, pictures, artworks, and recordings (both digital and analog). By the same means, the robot also learns how to cook, build things, enhance itself, and farm.
 
-Hunt, gather, farm, build, explore.
+[[Hunt]], [[gather]], [[farm]], [[build]], [[explore]].

@@ -1,6 +1,4 @@
-EcoMechs
-========
-***Robots directed to restore the world***
+Robots directed to restore the world
 # Stats
 ## Health
 ## Energy

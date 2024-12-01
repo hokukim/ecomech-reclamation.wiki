@@ -2,14 +2,14 @@ Robots directed to restore the world
 # Stats
 ## Health
 ## Energy
-## Tools
-### Self
+# Tools
+## Self
 Hunt, gather, harvest, explore.
-### Machete
+## Machete
 Hunt, gather, chop.
-### Spade
+## Spade
 Harvest
-### Axe
+## Axe
 Chop
-### Mining pick
+## Mining pick
 Mine

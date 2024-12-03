@@ -1,1 +1,62 @@
-https://mermaid.live/edit#pako:eNqNVNFqwjAU_ZWQp83NB30MQxi6oSB7URiMvFzaqy3atEvSDXH--27arqY1hflQk3vOTU_uOfTMozxGLnh0BGMWKew1ZFLNE9AQWdTj8ejls0yLDJXtllfqi2q5PknVLpnkE8kZobQa0WplkU5rTyBgiRB7J_rQPEFjB7A17s0A9Io41PWOUORqANzqVB06rR1t4_HPrN3U9-gKDBA6KgN4R2oA7-kNMPqiA5TO1uF1ud6N3N_2VKBUUlWes9bUs1SMfg9vkKFgxtKr9k2JJnO0iWCpG1NVebYWooNfWeAOlUG_NNcIFuMFPQRzz22aYYO1oRFsnRr75ITNGqy9gmCePRW0KRDj5h2X6yVa2vmqmGi9tNWinIuC9dNWYc5A0tMNW4U46wTrZa1CatMmgt2kzYOnQ3BjKLXf5tEnTEOE0ADcHM__NMnr99sCAfiLjWDXANUHavi-u785yjF8K4ImhKYfmnu_tgQVm4E5MZLCH3mGOoM0pg9bpUJymyBFjwtaxqAPktc8KG2-OamIC6tLfOQ6L_cJFzs4GtqVRUyhbb6Kf5QC1EeeZw3p8gtZ09oV
+```mermaid
+classDiagram
+Character--*Equipment
+Character--*Inventory
+Inventory "1" --* "*" Item
+Equipment--*HeadEquipment
+Equipment--*ChestEquipment
+Equipment--*LegsEquipment
+Equipment--*FeetEquipment
+Equipment--*WeaponEquipment
+Equipment--*TrinketEquipment
+HeadEquipment--|>EquipmentItem
+ChestEquipment--|>EquipmentItem
+LegsEquipment--|>EquipmentItem
+FeetEquipment--|>EquipmentItem
+WeaponEquipment--|>EquipmentItem
+TrinketEquipment--|>EquipmentItem
+EquipmentItem--|>Item
+Item--*ItemType
+
+class Character{
+    +Name: string
+    +Health: int
+    +Attack: int
+    +Defense: int
+    +CreatedDate: DateTime
+    +Inventory: List<Item>
+    +Equipment: Equipment
+    +Speed: int
+}
+
+class Equipment{
+    +Head: HeadEquipment
+    +Chest: ChestEquipment
+    +Legs: LegsEquipment
+    +Feet: FeetEquipment
+    +Weapon1: WeaponEquipment
+    +Weapon2: WeaponEquipment
+    +Trinket1: TrinketEquipment
+    +Trinket2: TrinketEquipment
+}
+
+class EquipmentItem{
+    +Attack: int
+    +Defense: int
+}
+
+class Item{
+    +Name: string
+    +ItemType: ItemType
+    +Draw()
+}
+
+class ItemType{
+    +HeadEquipment
+    +ChestEquipment
+    +LegsEquipment
+    +FeetEquipment
+    +HandsEquipment
+    +Trinket 
+}
+```

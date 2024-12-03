@@ -1,9 +1,10 @@
 * [Home](https://github.com/hokukim/ecomech-reclamation/wiki)
-* Things to do
+* Features
   * [Build](https://github.com/hokukim/ecomech-reclamation/wiki/Build)
+  * [EcoMechs](https://github.com/hokukim/ecomech-reclamation/wiki/EcoMechs)
   * [Explore](https://github.com/hokukim/ecomech-reclamation/wiki/Explore)
   * [Farm](https://github.com/hokukim/ecomech-reclamation/wiki/Farm)
   * [Gather](https://github.com/hokukim/ecomech-reclamation/wiki/Gather)
   * [Hunt](https://github.com/hokukim/ecomech-reclamation/wiki/Hunt)
-* [Character](https://github.com/hokukim/ecomech-reclamation/wiki/Character)
-  * [EcoMechs](https://github.com/hokukim/ecomech-reclamation/wiki/EcoMechs)
+* Dev docs
+  * [Character](https://github.com/hokukim/ecomech-reclamation/wiki/Character)

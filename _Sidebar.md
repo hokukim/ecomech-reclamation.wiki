@@ -8,3 +8,4 @@
   * [Hunt](https://github.com/hokukim/ecomech-reclamation/wiki/Hunt)
 * Dev docs
   * [Character](https://github.com/hokukim/ecomech-reclamation/wiki/Character)
+  * [PlayerInput](https://github.com/hokukim/ecomech-reclamation/wiki/PlayerInput)

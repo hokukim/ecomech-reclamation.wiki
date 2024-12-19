@@ -6,6 +6,8 @@
   * [Farm](https://github.com/hokukim/ecomech-reclamation/wiki/Farm)
   * [Gather](https://github.com/hokukim/ecomech-reclamation/wiki/Gather)
   * [Hunt](https://github.com/hokukim/ecomech-reclamation/wiki/Hunt)
+* Graphics
+  * [Heads-up display] (https://github.com/hokukim/ecomech-reclamation/wiki/HeadsUpDisplay)
 * Dev docs
   * [Character](https://github.com/hokukim/ecomech-reclamation/wiki/Character)
   * [PlayerInput](https://github.com/hokukim/ecomech-reclamation/wiki/PlayerInput)
